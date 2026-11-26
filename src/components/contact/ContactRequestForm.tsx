@@ -10,9 +10,11 @@ import {
   ERRAND_SERVICE_OPTIONS,
 } from "../../constants/contact";
 import { WHATSAPP_NUMBER } from "../../constants/whatsapp";
+import { createOrderId } from "../../lib/order-id";
 import { buildErrandMessage, buildWhatsAppHref } from "../../lib/whatsapp";
-import type { ErrandCustomerType, ErrandService } from "../../types/contact";
+import type { ErrandCustomerType, ErrandService, RequestSentDetails } from "../../types/contact";
 import { Button, Input, Select, Textarea } from "../ui";
+import { RequestSentModal } from "./RequestSentModal";
 
 const copy = CONTACT_PAGE_COPY;
 const PREFILL_LOCATIONS = new Set(["lagos", "abuja", "port-harcourt"]);
@@ -46,7 +48,7 @@ export function ContactRequestForm({ titleAs = "h2" }: ContactRequestFormProps) 
     () => ERRAND_SERVICE_OPTIONS.find((option) => option.value === serviceParam)?.value ?? "",
   );
   const [selectErrors, setSelectErrors] = useState<SelectErrors>({});
-  const [readyHref, setReadyHref] = useState<string | null>(null);
+  const [sentRequest, setSentRequest] = useState<RequestSentDetails | null>(null);
 
   const initialLocation =
     locationParam && PREFILL_LOCATIONS.has(locationParam)
@@ -65,21 +67,25 @@ export function ContactRequestForm({ titleAs = "h2" }: ContactRequestFormProps) 
     if (!nativeValid || errors.customerType || errors.service || !configured) return;
 
     const data = new FormData(form);
+    const orderId = createOrderId();
+    const serviceLabel = ERRAND_SERVICE_OPTIONS.find((option) => option.value === service)?.label ?? "";
     const message = buildErrandMessage({
+      orderId,
       name: readField(data, "name"),
       phone: readField(data, "phone"),
       customerType: ERRAND_CUSTOMER_TYPES.find((option) => option.value === customerType)?.label ?? "",
       location: readField(data, "location"),
-      service: ERRAND_SERVICE_OPTIONS.find((option) => option.value === service)?.label ?? "",
+      service: serviceLabel,
       timing: readField(data, "timing"),
       details: readField(data, "details"),
     });
-    const href = buildWhatsAppHref(WHATSAPP_NUMBER, message);
-    setReadyHref(href);
-    window.open(href, "_blank", "noopener,noreferrer");
+    const whatsappHref = buildWhatsAppHref(WHATSAPP_NUMBER, message);
+    window.open(whatsappHref, "_blank", "noopener,noreferrer");
+    setSentRequest({ orderId, service: serviceLabel, whatsappHref });
   }
 
   return (
+    <>
     <form className="flex flex-col gap-4" onSubmit={handleSubmit} suppressHydrationWarning>
       <div>
         <Title className="text-2xl font-bold tracking-tight text-foreground">{copy.formTitle}</Title>
@@ -123,14 +129,6 @@ export function ContactRequestForm({ titleAs = "h2" }: ContactRequestFormProps) 
           {copy.notConfigured}
         </p>
       ) : null}
-      {readyHref ? (
-        <p className="text-sm font-medium text-accent-deep" role="status">
-          {copy.successNote}{" "}
-          <a className="font-semibold text-brand underline underline-offset-2 hover:text-brand-deep" href={readyHref} rel="noopener noreferrer" target="_blank">
-            {copy.fallbackLinkLabel}
-          </a>
-        </p>
-      ) : null}
 
       <div>
         <Button className="w-full font-bold sm:w-auto" disabled={!configured} size="lg" type="submit" variant="brand">
@@ -139,5 +137,7 @@ export function ContactRequestForm({ titleAs = "h2" }: ContactRequestFormProps) 
         </Button>
       </div>
     </form>
+    {sentRequest ? <RequestSentModal onClose={() => setSentRequest(null)} request={sentRequest} /> : null}
+    </>
   );
 }

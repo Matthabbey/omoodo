@@ -14,7 +14,7 @@ const badgeVariants = cva(
         blur: "border border-white/30 bg-deep/40 text-white backdrop-blur-md",
       },
       size: {
-        sm: "px-2.5 py-0.5 text-[10px]",
+        sm: "px-2.5 py-0.5 text-xs",
         md: "px-3 py-1 text-xs",
       },
     },

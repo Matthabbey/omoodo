@@ -18,6 +18,7 @@ export interface ErrandOption<Value extends string> {
 
 /** The answers that become the WhatsApp message. Select answers carry their labels. */
 export interface ErrandRequest {
+  readonly orderId: string;
   readonly name: string;
   readonly phone: string;
   readonly customerType: string;
@@ -25,6 +26,24 @@ export interface ErrandRequest {
   readonly service: string;
   readonly timing: string;
   readonly details: string;
+}
+
+/** A submitted request, shown in the success modal. */
+export interface RequestSentDetails {
+  readonly orderId: string;
+  /** Service label, e.g. "Ọmọ Ọdọ Shop". */
+  readonly service: string;
+  /** WhatsApp link carrying the prepared message, for reopening it. */
+  readonly whatsappHref: string;
+}
+
+export interface RequestSentModalCopy {
+  readonly title: string;
+  readonly body: string;
+  readonly orderIdLabel: string;
+  readonly serviceLabel: string;
+  readonly reopenLabel: string;
+  readonly closeLabel: string;
 }
 
 export type ContactBulletIcon = "message-circle" | "globe" | "receipt";
@@ -52,7 +71,6 @@ export interface ContactPageCopy {
   };
   readonly selectRequired: string;
   readonly submitLabel: string;
-  readonly successNote: string;
-  readonly fallbackLinkLabel: string;
+  readonly successModal: RequestSentModalCopy;
   readonly notConfigured: string;
 }

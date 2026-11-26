@@ -21,7 +21,7 @@ export function DateTimePickerTimePanel({
         options={[{ value: "", label: "Choose a time" }, ...getTimeOptions()]}
         value={value}
       />
-      <p className="mt-2 text-xs text-muted">Select both a date and time to complete this field.</p>
+      <p className="mt-2 text-sm text-muted">Select both a date and time to complete this field.</p>
     </div>
   );
 }

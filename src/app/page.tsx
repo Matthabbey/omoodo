@@ -1,5 +1,4 @@
 import { HomeHero } from "../components/hero/HomeHero";
-import { ValuesSection } from "../components/home/ValuesSection";
 import { HomeFaqSection } from "../components/home/HomeFaqSection";
 import { HomeFinalCta } from "../components/home/HomeFinalCta";
 import { HomeIntroduction } from "../components/home/HomeIntroduction";
@@ -17,7 +16,6 @@ export default function Home() {
       <HomeHero />
       <HomeServicesStory />
       <HomeIntroduction />
-      <ValuesSection />
       <HomeKnowledgeSections />
       {showReviews ? <HomeReviewsSection /> : <HomeScenariosSection />}
       <HomeFaqSection />

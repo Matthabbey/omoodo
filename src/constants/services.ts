@@ -1,5 +1,6 @@
 import type { ServicePageData } from "../types/service";
 import type { HeroPillarId } from "../types/hero";
+import { BRAND_NAME } from "./brand";
 
 /**
  * Detail photos (public/images/services/{slug}-detail.jpg) are real photographs from Pexels,
@@ -13,7 +14,7 @@ export const SERVICE_PAGES: readonly ServicePageData[] = [
     iconName: "concierge-bell",
     name: "Concierge",
     eyebrow: "Personal representation",
-    headline: "Your Trusted Partner for Getting Things Done",
+    headline: "Your Trusted Partner on the Ground",
     description:
       "Sometimes, you don't need a one-time service. You need someone you can trust to keep things handled for you.",
     imageSrc: "/images/hero/hero-concierge.jpg",
@@ -32,7 +33,7 @@ export const SERVICE_PAGES: readonly ServicePageData[] = [
     eyebrow: "Mobility and transportation",
     headline: "Arrive comfortably. Travel confidently.",
     description:
-      "Airport transfers, executive transport, and event travel arranged with dependable local coordination.",
+      "We make transportation arrangements convenient and dependable.",
     imageSrc: "/images/hero/hero-move.jpg",
     imageAlt: "Professional chauffeur beside an executive vehicle",
     detailImageSrc: "/images/services/move-detail.jpg",
@@ -49,7 +50,7 @@ export const SERVICE_PAGES: readonly ServicePageData[] = [
     eyebrow: "Accommodation and travel",
     headline: "Feel at home, wherever you land.",
     description:
-      "Discover considered stays and travel arrangements selected around comfort, convenience, and your plans.",
+      "We help customers arrange comfortable accommodation and travel-related services.",
     imageSrc: "/images/hero/hero-stay.jpg",
     imageAlt: "Sunlit contemporary serviced apartment in Lagos",
     detailImageSrc: "/images/services/stay-detail.jpg",
@@ -66,7 +67,7 @@ export const SERVICE_PAGES: readonly ServicePageData[] = [
     eyebrow: "Home and lifestyle support",
     headline: "Make more room for what matters.",
     description:
-      "From laundry and errands to trusted home support, everyday details are coordinated with care.",
+      "We take care of everyday tasks and services that save our customers time and reduce the stress of managing them personally.",
     imageSrc: "/images/hero/hero-home.jpg",
     imageAlt: "Lifestyle assistant preparing a home-care delivery",
     detailImageSrc: "/images/services/home-care-detail.jpg",
@@ -80,10 +81,10 @@ export const SERVICE_PAGES: readonly ServicePageData[] = [
     slug: "shop",
     iconName: "shopping-bag",
     name: "Shop",
-    eyebrow: "Sourcing and procurement",
+    eyebrow: "Shopping and procurement",
     headline: "Get what you need, with clarity.",
     description:
-      "Personal shopping, business supplies, and event sourcing coordinated with transparent updates and receipts.",
+      "We help customers source, purchase and coordinate the delivery of goods for personal, family, business and event needs.",
     imageSrc: "/images/hero/hero-shop.jpg",
     imageAlt: "Procurement specialist checking selected items",
     detailImageSrc: "/images/services/shop-detail.jpg",
@@ -100,7 +101,7 @@ export const SERVICE_PAGES: readonly ServicePageData[] = [
     eyebrow: "Events and occasions",
     headline: "Your occasion, handled on the ground.",
     description:
-      "Planning support, procurement, transport and vendor coordination, so the day runs the way you pictured it.",
+      "We provide practical support for events and important occasions.",
     // Real photograph: Pexels photo 30156896 by Deji Prince (Lagos),
     // https://www.pexels.com/photo/elegant-candlelit-wedding-reception-table-decor-30156896/ (Pexels licence).
     imageSrc: "/images/hero/hero-events.jpg",
@@ -119,7 +120,7 @@ export const SERVICE_PAGES: readonly ServicePageData[] = [
     eyebrow: "Giving and impact projects",
     headline: "Give with intention. See it delivered.",
     description:
-      "We design, plan and carry out personal and community giving projects, and show you what your gift achieved.",
+      `${BRAND_NAME} Gives helps individuals who want to make a difference by designing and organising meaningful giving projects for people and communities in need.`,
     // Photograph supplied by the business owner on 2026-11-12 (original file name "charity.jpg");
     // source and licence not yet recorded.
     imageSrc: "/images/hero/hero-gives-community.jpg",

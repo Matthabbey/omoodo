@@ -6,7 +6,6 @@ import { HOW_IT_WORKS_WATERMARK_ART } from "../../constants/cultural-watermarks"
 import { Badge } from "../ui/Badge";
 import { CulturalWatermarks } from "./CulturalWatermarks";
 import { HomeExperienceSection } from "./HomeExperienceSection";
-import { HomePricingSection } from "./HomePricingSection";
 import { ScrollReveal } from "./ScrollReveal";
 
 export function HomeKnowledgeSections() {
@@ -40,8 +39,6 @@ export function HomeKnowledgeSections() {
           </div>
         </ScrollReveal>
       </section>
-
-      <HomePricingSection />
 
       <HomeExperienceSection />
     </>

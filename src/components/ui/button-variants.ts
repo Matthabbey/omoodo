@@ -17,7 +17,7 @@ export const buttonVariants = cva(
           "text-muted hover:bg-brand-soft hover:text-brand-deep",
       },
       size: {
-        sm: "h-8 px-3.5 text-xs",
+        sm: "h-9 px-4 text-sm",
         md: "h-10 px-5 text-sm",
         lg: "h-12 px-7 text-base",
         icon: "h-10 w-10 p-0",

@@ -25,11 +25,11 @@ export function SatisfactionShowcase() {
         <div className="absolute top-3.5 left-3.5 sm:top-5 sm:left-5 z-10">
           <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-deep/80 px-3.5 py-1 text-xs font-mono text-white shadow-lg backdrop-blur-md">
             <span className="h-2 w-2 rounded-full bg-accent animate-pulse" />
-            <span className="font-bold tracking-wider text-[10px] text-accent">
+            <span className="font-bold tracking-wider text-xs text-accent">
               {HOME_SHOWCASE_COPY.chip}
             </span>
             <span className="text-white/30">•</span>
-            <span className="text-white/85 text-[10px] uppercase">
+            <span className="text-white/85 text-xs uppercase">
               {HOME_SHOWCASE_COPY.title}
             </span>
           </div>
@@ -44,12 +44,12 @@ export function SatisfactionShowcase() {
               </div>
               <div className="min-w-0">
                 <div className="flex items-center gap-2">
-                  <span className="text-xs font-semibold text-brand-soft">
+                  <span className="text-sm font-semibold text-brand-soft">
                     {HOME_SHOWCASE_COPY.location}
                   </span>
                   <CheckCircle2 className="h-3.5 w-3.5 text-accent" />
                 </div>
-                <p className="truncate text-xs font-bold text-white">
+                <p className="truncate text-sm font-bold text-white">
                   {HOME_SHOWCASE_COPY.proofLine}
                 </p>
               </div>

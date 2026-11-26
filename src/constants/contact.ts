@@ -78,7 +78,13 @@ export const CONTACT_PAGE_COPY: ContactPageCopy = {
   },
   selectRequired: "Please choose an option.",
   submitLabel: "Send via WhatsApp",
-  successNote: "Your message is ready in WhatsApp.",
-  fallbackLinkLabel: "If it did not open, tap here.",
+  successModal: {
+    title: "Request submitted",
+    body: "WhatsApp has opened with your request. Tap Send in WhatsApp to deliver it, and we'll confirm availability and the final price.",
+    orderIdLabel: "Order ID",
+    serviceLabel: "Service",
+    reopenLabel: "Open WhatsApp again",
+    closeLabel: "Done",
+  },
   notConfigured: "WhatsApp requests are not configured yet. Set NEXT_PUBLIC_WHATSAPP_NUMBER to enable this form.",
 };

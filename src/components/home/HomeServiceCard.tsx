@@ -30,7 +30,7 @@ export function HomeServiceCard({ card, service, className }: HomeServiceCardPro
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-deep via-deep/75 via-55% to-transparent" />
 
         <div className="p-5 text-shadow-sm text-shadow-deep/60">
-          <p className="text-[11px] font-semibold uppercase tracking-widest text-accent">{service.eyebrow}</p>
+          <p className="text-xs font-semibold uppercase tracking-widest text-accent">{service.eyebrow}</p>
           <h2 className="mt-1.5 text-xl font-bold leading-tight tracking-tight">{title}</h2>
           {"points" in card ? (
             <ul className="mt-3 list-disc space-y-0.5 pl-5 text-sm leading-5 text-white/90 marker:text-accent">

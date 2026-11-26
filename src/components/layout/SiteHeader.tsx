@@ -135,7 +135,7 @@ export function SiteHeader() {
                       }`}>
                         {service.name}
                       </span>
-                      <span className="mt-0.5 block text-xs font-medium text-brand">{service.eyebrow}</span>
+                      <span className="mt-0.5 block text-sm font-medium text-brand">{service.eyebrow}</span>
                     </span>
                     <ArrowRight aria-hidden="true" className="h-4 w-4 shrink-0 text-brand opacity-0 transition group-hover:translate-x-0.5 group-hover:opacity-100" />
                   </Link>

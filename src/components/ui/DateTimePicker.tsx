@@ -135,7 +135,7 @@ export function DateTimePicker({
 
   return (
     <div className="relative grid gap-1.5" ref={rootRef}>
-      <label className="text-xs font-semibold text-foreground" htmlFor={id}>{label}</label>
+      <label className="text-sm font-semibold text-foreground" htmlFor={id}>{label}</label>
       <button
         aria-expanded={isOpen}
         aria-haspopup="dialog"
@@ -220,7 +220,7 @@ export function DateTimePicker({
               })}
             </div>
             <button
-              className="mt-3 flex w-full items-center justify-center gap-2 rounded-lg py-2 text-xs font-semibold leading-none text-brand transition hover:bg-brand-soft [&_svg]:shrink-0"
+              className="mt-3 flex w-full items-center justify-center gap-2 rounded-lg py-2 text-sm font-semibold leading-none text-brand transition hover:bg-brand-soft [&_svg]:shrink-0"
               onClick={() => {
                 updateValue("");
                 setVisibleMonth(new Date());

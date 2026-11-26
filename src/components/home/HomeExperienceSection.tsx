@@ -8,7 +8,7 @@ import { CulturalWatermarks } from "./CulturalWatermarks";
 import { SatisfactionShowcase } from "./SatisfactionShowcase";
 import { ScrollReveal } from "./ScrollReveal";
 
-/** Chapter 06: the proof image beside the request form, so the ask sits next to the evidence. */
+/** Chapter 05: the proof image beside the request form, so the ask sits next to the evidence. */
 export function HomeExperienceSection() {
   return (
     <section

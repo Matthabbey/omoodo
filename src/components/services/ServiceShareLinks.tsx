@@ -51,7 +51,7 @@ export function ServiceShareLinks({ url, title }: ServiceShareLinksProps) {
       >
         <Link2 aria-hidden="true" className="h-4 w-4" />
       </Button>
-      <span aria-live="polite" className="text-xs font-semibold text-accent">
+      <span aria-live="polite" className="text-sm font-semibold text-accent">
         {status === "copied" ? SERVICE_SHARE_COPY.copied : null}
         {status === "failed" ? SERVICE_SHARE_COPY.copyFailed : null}
       </span>

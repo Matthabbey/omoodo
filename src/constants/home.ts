@@ -92,13 +92,6 @@ export const HOME_AUDIENCES: readonly HomeAudience[] = [
   },
 ];
 
-export const HOME_PRICING_OPTIONS = [
-  { title: "Fixed service fees", description: "For simple and predictable services." },
-  { title: "Percentage-based fees", description: "For procurement, bookings and assignments where costs vary by scope." },
-  { title: "Management fees", description: "For projects requiring supervision, coordination or ongoing oversight." },
-  { title: "Concierge retainers", description: "For continuous, personalised support for people, families and businesses." },
-] as const;
-
 export const HOME_PURPOSE: readonly HomePurpose[] = [
   {
     id: "vision",

@@ -123,7 +123,7 @@ export function Select({
   return (
     <div className={cn("flex flex-col gap-1.5 w-full relative", className)} ref={containerRef}>
       {label && (
-        <label className="text-xs font-semibold text-foreground select-none" htmlFor={selectId}>
+        <label className="text-sm font-semibold text-foreground select-none" htmlFor={selectId}>
           {label}
         </label>
       )}
@@ -191,8 +191,8 @@ export function Select({
         </ul>
       )}
 
-      {error && <p className="text-xs font-medium text-red-600" id={`${selectId}-error`} role="alert">{error}</p>}
-      {hint && !error && <p className="text-xs text-muted" id={`${selectId}-hint`}>{hint}</p>}
+      {error && <p className="text-sm font-medium text-red-600" id={`${selectId}-error`} role="alert">{error}</p>}
+      {hint && !error && <p className="text-sm text-muted" id={`${selectId}-hint`}>{hint}</p>}
     </div>
   );
 }

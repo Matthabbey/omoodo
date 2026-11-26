@@ -17,7 +17,7 @@ const Input = React.forwardRef<HTMLInputElement, InputProps>(
       <div className="flex flex-col gap-1.5 w-full">
         {label && (
           <label
-            className="text-xs font-semibold text-foreground"
+            className="text-sm font-semibold text-foreground"
             htmlFor={inputId}
           >
             {label}
@@ -53,12 +53,12 @@ const Input = React.forwardRef<HTMLInputElement, InputProps>(
           />
         </div>
         {error && (
-          <p className="text-xs font-medium text-red-600" id={`${inputId}-error`} role="alert">
+          <p className="text-sm font-medium text-red-600" id={`${inputId}-error`} role="alert">
             {error}
           </p>
         )}
         {hint && !error && (
-          <p className="text-xs text-muted" id={`${inputId}-hint`}>
+          <p className="text-sm text-muted" id={`${inputId}-hint`}>
             {hint}
           </p>
         )}

@@ -31,7 +31,7 @@ export function HomeAudienceSlide({ audience, tone }: HomeAudienceSlideProps) {
           />
           <div aria-hidden="true" className={cn("absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t to-transparent", dark ? "from-deep" : "from-surface")} />
         </div>
-        <p className={cn("flex items-center gap-2 text-[11px] font-black uppercase tracking-[0.2em]", dark ? "text-accent" : "text-brand")}>
+        <p className={cn("flex items-center gap-2 text-xs font-black uppercase tracking-[0.2em]", dark ? "text-accent" : "text-brand")}>
           <span aria-hidden="true" className={cn("h-2 w-2 rounded-full", dark ? "bg-accent" : "bg-brand")} />
           {audience.eyebrow}
         </p>

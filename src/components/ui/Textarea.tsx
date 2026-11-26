@@ -20,7 +20,7 @@ export function Textarea({
 
   return (
     <div className="flex w-full flex-col gap-1.5">
-      <label className="text-xs font-semibold text-foreground" htmlFor={inputId}>
+      <label className="text-sm font-semibold text-foreground" htmlFor={inputId}>
         {label}
       </label>
       <textarea
@@ -37,8 +37,8 @@ export function Textarea({
         suppressHydrationWarning
         {...props}
       />
-      {error && <p className="text-xs font-medium text-red-600" id={`${inputId}-error`} role="alert">{error}</p>}
-      {hint && !error && <p className="text-xs text-muted" id={`${inputId}-hint`}>{hint}</p>}
+      {error && <p className="text-sm font-medium text-red-600" id={`${inputId}-error`} role="alert">{error}</p>}
+      {hint && !error && <p className="text-sm text-muted" id={`${inputId}-hint`}>{hint}</p>}
     </div>
   );
 }

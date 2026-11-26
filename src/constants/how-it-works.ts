@@ -85,13 +85,7 @@ export const HOW_IT_WORKS_STEPS = [
     title: "We complete & confirm",
     description:
       "We follow through, confirm completion and provide relevant documentation, receipts, photos or other evidence where appropriate.",
-  },
-  {
-    number: "06",
-    title: "You have peace of mind",
-    description:
-      "You can focus on what matters while knowing that the responsibility is being properly handled.",
-  },
+  }
 ] as const;
 
 export const HOW_IT_WORKS_CARD_ART: readonly (readonly CulturalWatermarkArt[])[] = [

@@ -67,6 +67,11 @@ Open Graph image live beside `src/app/layout.tsx` as file-based metadata.
 - Keep heading hierarchy, line-height, and text measure consistent. Use
   sentence case for product UI, concise labels, and readable line lengths.
   Avoid using oversized display type for dense dashboard content.
+- Minimum text sizes: never below `text-xs` (12px), and reserve `text-xs` for
+  short bold uppercase labels, tags and compact calendar cells. Anything read
+  as words — form labels, hints, errors, descriptions, button text, footer
+  lines — uses at least `text-sm` (14px); the hero intro paragraph uses
+  `text-base` (16px) at every width.
 
 ### Shape, spacing, and surfaces
 

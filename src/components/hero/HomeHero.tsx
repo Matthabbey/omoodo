@@ -36,7 +36,7 @@ export function HomeHero() {
       <div>
         <div className="animate-hero-content mx-auto flex w-full max-w-7xl flex-col gap-5 px-4 pb-24 pt-3 sm:px-6 lg:flex-row lg:pb-10 lg:items-center lg:justify-between lg:px-8 lg:pr-52 xl:pb-12 xl:pt-2">
           <div className="max-w-3xl">
-            <p className="text-xs font-semibold text-accent-deep sm:text-sm">{HERO_EYEBROW}</p>
+            <p className="text-sm font-semibold text-accent-deep">{HERO_EYEBROW}</p>
             <h1 className="mt-1 text-2xl font-bold leading-[1.1] tracking-tight sm:text-3xl xl:text-4xl" id={HERO_HEADING_ID}>
               {HERO_HEADLINE_LEAD} {HERO_HEADLINE_TAIL}{" "}
               <span className="relative inline-block whitespace-nowrap text-brand">
@@ -44,7 +44,7 @@ export function HomeHero() {
                 <span aria-hidden="true" className="absolute inset-x-0 bottom-0.5 h-1.5 rounded-full bg-accent/90" />
               </span>
             </h1>
-            <p className="mt-2 max-w-2xl text-sm leading-6 text-muted sm:text-base">{HERO_DESCRIPTION}</p>
+            <p className="mt-2 max-w-2xl text-base leading-7 text-muted">{HERO_DESCRIPTION}</p>
           </div>
           <div className="flex shrink-0 flex-col gap-3 sm:flex-row sm:items-center">
             <Link className={cn(buttonVariants({ variant: "primary", size: "lg" }), "font-bold")} href={HERO_PRIMARY_CTA.href}>

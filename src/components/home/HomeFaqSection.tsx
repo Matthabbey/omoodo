@@ -5,7 +5,7 @@ import { Badge } from "../ui";
 import { CulturalWatermarks } from "./CulturalWatermarks";
 import { ScrollReveal } from "./ScrollReveal";
 
-/** Chapter 07: native disclosure elements, so the answers open without any script. */
+/** Chapter 06: native disclosure elements, so the answers open without any script. */
 export function HomeFaqSection() {
   return (
     <section className="relative isolate scroll-mt-20 border-t border-border bg-background py-20 sm:py-28" id={FAQ_SECTION_ID}>

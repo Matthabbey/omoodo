@@ -19,7 +19,7 @@ export function HowItWorksFeedCard({ item }: HowItWorksFeedCardProps) {
           </span>
           <div className="min-w-0">
             <p className="text-sm font-bold">{item.title}</p>
-            <p className="mt-0.5 text-xs text-muted">{item.meta}</p>
+            <p className="mt-0.5 text-sm text-muted">{item.meta}</p>
           </div>
         </div>
         {item.badge && (

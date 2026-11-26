@@ -28,6 +28,7 @@ export const HOME_SERVICE_CARDS: readonly HomeServiceCard[] = [
       "Apartment bookings",
       "Premium accommodation",
       "Travel-related reservations",
+      "Visa applications (UK and Schengen)",
       "Local travel arrangements",
     ],
   },
@@ -57,7 +58,6 @@ export const HOME_SERVICE_CARDS: readonly HomeServiceCard[] = [
     points: [
       "Event planning support",
       "Event procurement",
-      "Wedding transportation",
       "Vendor coordination",
       "Event logistics and on-ground support",
     ],
