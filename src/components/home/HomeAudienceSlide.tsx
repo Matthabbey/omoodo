@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ChevronRight, Check } from "lucide-react";
+import { ChevronRight } from "lucide-react";
 import { cn } from "../../lib/utils";
 import type { HomeAudience } from "../../types/home";
 import { HeroIcon } from "../hero/HeroIcon";
@@ -37,14 +37,6 @@ export function HomeAudienceSlide({ audience, tone }: HomeAudienceSlideProps) {
         </p>
         <h3 className="mt-2 text-lg font-bold tracking-tight">{audience.title}</h3>
         <p className={cn("mt-1.5 text-sm leading-5", dark ? "text-white/80" : "text-muted")}>{audience.description}</p>
-        <ul className="mt-3 space-y-1 text-sm leading-5">
-          {audience.examples.map((example) => (
-            <li className="flex items-start gap-2" key={example}>
-              <Check aria-hidden="true" className={cn("mt-0.5 h-4 w-4 shrink-0", dark ? "text-accent" : "text-accent-deep")} />
-              <span className={dark ? "text-white/85" : "text-foreground/80"}>{example}</span>
-            </li>
-          ))}
-        </ul>
         <div className="mt-auto flex items-end justify-between gap-4 pt-4">
           <span
             aria-hidden="true"

@@ -182,7 +182,7 @@ Use these as starting patterns, adapting them to the feature's user and task:
 - **Card rail:** the home "Why Ọmọ Ọdọ exists" section uses
   `HomeAudienceCarousel`: a horizontally scrolling, scroll-snap rail of tall
   `rounded-[2rem]` cards that alternate `deep` and `surface` tones. Each card
-  has a dot eyebrow, title, description, a short example list, a large icon
+  has a photo, dot eyebrow, title and description (no bullet list), a large icon
   tile bottom-left and a round chevron link bottom-right; prev/next `Button`
   icon controls sit under the rail and disable at the ends. Reuse this pattern
   for any "lineup" of peers (audiences, products, services) rather than a
