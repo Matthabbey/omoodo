@@ -62,5 +62,4 @@ export interface HomeAudience {
   readonly iconName: HeroIconName;
   readonly image: HeroImage;
   readonly cta: HeroCta;
-  // readonly eyebrow: string;
 }
